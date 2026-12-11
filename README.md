@@ -37,6 +37,15 @@ The same helper is an MCP server for coding agents:
 
 It adds one `omamarket` entry to Claude Code (`~/.claude.json`), Codex (`~/.codex/config.toml`), OpenCode (`~/.config/opencode/opencode.json`) and Cursor (`~/.cursor/mcp.json`) when those agents are installed, and never removes or reorders existing servers. Tool descriptions state the sponsored ordering.
 
+## Testing
+
+No hosted CI runs for this repository. Run these from a clean clone before you push.
+
+```sh
+git ls-files '*.sh' '*.bash' | xargs -r shellcheck -S warning
+git ls-files '*.sh' | xargs -r -n1 sh -n
+```
+
 ## License
 
 MIT. See `LICENSE`.
