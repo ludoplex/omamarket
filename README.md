@@ -63,7 +63,7 @@ Stamp: 2026-10-15T17:05-0600.
 | repository root | The Omarchy plugin `io.github.ludoplex.omamarket` (`manifest.json`, `BarWidget.qml`, `Panel.qml`, `Model.js`, `bin/install-helper.sh`, `helper.lock`). Validated with `omarchy plugin validate` (omacom/omarchy `bin/omarchy-plugin-validate`). |
 | `helper/src/omamarket.c` | APE host: QuickJS-ng + native `t3:net` (loopback sockets) + native `oma:host` (Cosmopolitan `libc/dce.h` kernel detection). |
 | `helper/js/` | `main.mjs` CLI, `host.mjs` profile detector, `lanes.mjs` fetchers + ranking rule, `mcp.mjs` stdio MCP server, `agents.mjs` additive agent-config writer, `serve.mjs` loopback JSON API, `pinned.json` block A. |
-| `helper/scripts/build.sh` | Fat x86_64+aarch64 build with the JS embedded at `/zip/js/` (`zipobj`). Toolchain: cosmocc 14.1.0 + quickjs-ng . |
+| `helper/scripts/build.sh` | Fat x86_64+aarch64 build with the JS embedded at `/zip/js/` (`zipobj`). Toolchain: cosmocc 5.0.0 (pinned in `cosmocc.mk`) + quickjs-ng . |
 | `helper/tests/run.mjs` | Test suite run inside the APE: `OMAMARKET_JS=tests/run.mjs sh dist/omamarket.com`. |
 | `helper/tests/host.test.sh` | Host-level checks: failed scripts never exit 0. |
 
